@@ -1,0 +1,10 @@
+__pycache__/
+.env
+*.pem
+.env.*
+*.key
+.venv/
+results/
+request.json
+response.json
+*.log
