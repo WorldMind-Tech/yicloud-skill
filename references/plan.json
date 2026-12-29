@@ -1,0 +1,9 @@
+{
+  "simulation": true, "machines": 2, "gpus_per_machine": 4,
+  "budget_micro_usd": 1000000, "deadline_min": 60,
+  "allow_interrupt": false, "resumable": true,
+  "offers": [
+    {"id":"regular", "per_machine_upper_micro_usd":480000, "wait_max_min":0,"runtime_min":36,"spot":false},
+    {"id":"interruptible","per_machine_upper_micro_usd":260000,"wait_max_min":30,"runtime_min":48,"spot":true}
+  ]
+}
