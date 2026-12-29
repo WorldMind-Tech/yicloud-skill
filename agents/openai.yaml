@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yi Cloud"
+  short_description: "连接 Yi Cloud，实时选机与估价，管理模型、沙盒和云主机"
+  default_prompt: "用 $yi-cloud 检查当前项目的连接和需求，查询实时目录与价格，等我确认后再执行计费操作。"
